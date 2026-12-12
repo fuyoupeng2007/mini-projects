@@ -1,0 +1,17 @@
+{
+  "name": "星河剑境 · 手势御剑",
+  "short_name": "星河剑境",
+  "description": "触屏与摄像头手势操控的八式仙侠粒子特效。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "theme_color": "#050e19",
+  "background_color": "#050e19",
+  "icons": [
+    {"src": "./icon-192.png", "sizes":"192x192","type":"image/png"},
+    {"src": "./icon-512.png", "sizes":"512x512","type":"image/png"},
+    {"src": "./icon-512.png", "sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
