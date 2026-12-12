@@ -1,0 +1,14 @@
+{
+  "name": "yushan-yiwan",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "node src/server/local.mjs",
+    "menu-review": "node src/server/review-menu.mjs",
+    "import-menu": "node src/server/import-menu.mjs"
+  },
+  "description": "喻山一碗 · 华中科技大学校园食堂指南"
+}

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 980" width="880" height="980" role="img" aria-labelledby="flow-title flow-desc">
+  <title id="flow-title">喻山一碗 · 用户主流程</title>
+  <desc id="flow-desc">从打开首页到记入饭卡的完整流程：选起点和预算，看附近食堂，按「有明确目标」或「没想法」分两条路走到菜品详情，然后去吃并记入饭卡。</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#4d6257" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="880" height="980" rx="16" fill="#f6f6ec"/>
+
+  <text x="40" y="46" fill="#183d32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="700">喻山一碗 · 用户主流程</text>
+  <text x="40" y="70" fill="#4d6257" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13">从「不知道吃什么」到「吃到并记下来」</text>
+
+  <!-- ── 阶段 1：找 ── -->
+  <g>
+    <rect x="320" y="100" width="240" height="56" rx="10" fill="#fdfdf7" stroke="#cdd8c9"/>
+    <text x="440" y="120" text-anchor="middle" dominant-baseline="central" fill="#183d32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600">打开首页 · 校园地图</text>
+    <text x="440" y="139" text-anchor="middle" dominant-baseline="central" fill="#4d6257" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12">16 个食堂图钉</text>
+  </g>
+  <line x1="440" y1="156" x2="440" y2="184" stroke="#4d6257" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="320" y="186" width="240" height="56" rx="10" fill="#fdfdf7" stroke="#cdd8c9"/>
+    <text x="440" y="206" text-anchor="middle" dominant-baseline="central" fill="#183d32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600">从这里找餐</text>
+    <text x="440" y="225" text-anchor="middle" dominant-baseline="central" fill="#4d6257" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12">选起点 + 预算上限</text>
+  </g>
+  <line x1="440" y1="242" x2="440" y2="270" stroke="#4d6257" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="320" y="272" width="240" height="48" rx="10" fill="#fdfdf7" stroke="#cdd8c9"/>
+    <text x="440" y="296" text-anchor="middle" dominant-baseline="central" fill="#183d32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600">看附近食堂和可选菜品</text>
+  </g>
+  <line x1="440" y1="320" x2="440" y2="348" stroke="#4d6257" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- ── 阶段 2：选（决策）── -->
+  <path d="M440 350 530 390 440 430 350 390Z" fill="#e5eade" stroke="#4d6257" stroke-width="1"/>
+  <text x="440" y="390" text-anchor="middle" dominant-baseline="central" fill="#183d32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600">有明确目标？</text>
+
+  <path d="M350 390 200 390 200 448" stroke="#4d6257" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="275" y="380" text-anchor="middle" fill="#a7432a" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600">否 · 没想法</text>
+
+  <path d="M530 390 680 390 680 448" stroke="#4d6257" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="605" y="380" text-anchor="middle" fill="#2f6b48" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="600">是 · 已有目标</text>
+
+  <!-- 左路：饭签 -->
+  <g>
+    <rect x="80" y="450" width="240" height="56" rx="10" fill="#fdfdf7" stroke="#cdd8c9"/>
+    <text x="200" y="470" text-anchor="middle" dominant-baseline="central" fill="#183d32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600">今天吃什么</text>
+    <text x="200" y="489" text-anchor="middle" dominant-baseline="central" fill="#4d6257" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12">地点 + 品类 + 预算</text>
+  </g>
+  <line x1="200" y1="506" x2="200" y2="534" stroke="#4d6257" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="80" y="536" width="240" height="56" rx="10" fill="#fdfdf7" stroke="#cdd8c9"/>
+    <text x="200" y="556" text-anchor="middle" dominant-baseline="central" fill="#183d32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600">抽签，或直接从网格挑</text>
+    <text x="200" y="575" text-anchor="middle" dominant-baseline="central" fill="#4d6257" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12">立即展示全部候选</text>
+  </g>
+
+  <!-- 右路：菜单 -->
+  <g>
+    <rect x="560" y="450" width="240" height="56" rx="10" fill="#fdfdf7" stroke="#cdd8c9"/>
+    <text x="680" y="470" text-anchor="middle" dominant-baseline="central" fill="#183d32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600">食堂详情</text>
+    <text x="680" y="489" text-anchor="middle" dominant-baseline="central" fill="#4d6257" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12">按片区找窗口</text>
+  </g>
+  <line x1="680" y1="506" x2="680" y2="534" stroke="#4d6257" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="560" y="536" width="240" height="56" rx="10" fill="#fdfdf7" stroke="#cdd8c9"/>
+    <text x="680" y="556" text-anchor="middle" dominant-baseline="central" fill="#183d32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600">窗口菜单</text>
+    <text x="680" y="575" text-anchor="middle" dominant-baseline="central" fill="#4d6257" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12">餐段 / 楼层 / 类别 / 预算</text>
+  </g>
+
+  <!-- 汇合 -->
+  <path d="M200 592 200 622 440 622" stroke="#4d6257" stroke-width="1.5" fill="none"/>
+  <path d="M680 592 680 622 440 622" stroke="#4d6257" stroke-width="1.5" fill="none"/>
+  <line x1="440" y1="622" x2="440" y2="650" stroke="#4d6257" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- ── 阶段 3：确认 ── -->
+  <g>
+    <rect x="320" y="652" width="240" height="56" rx="10" fill="#fdfdf7" stroke="#cdd8c9"/>
+    <text x="440" y="672" text-anchor="middle" dominant-baseline="central" fill="#183d32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600">菜品详情</text>
+    <text x="440" y="691" text-anchor="middle" dominant-baseline="central" fill="#4d6257" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12">价格 / 位置 / 评价 / 价牌原图</text>
+  </g>
+  <line x1="440" y1="708" x2="440" y2="736" stroke="#4d6257" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- ── 阶段 4：行动 ── -->
+  <g>
+    <rect x="320" y="738" width="240" height="56" rx="10" fill="#fdfdf7" stroke="#cdd8c9"/>
+    <text x="440" y="758" text-anchor="middle" dominant-baseline="central" fill="#183d32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600">去吃</text>
+    <text x="440" y="777" text-anchor="middle" dominant-baseline="central" fill="#4d6257" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12">步行导览 / 高德导航</text>
+  </g>
+  <line x1="440" y1="794" x2="440" y2="822" stroke="#4d6257" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- ── 阶段 5：记录 ── -->
+  <g>
+    <rect x="320" y="824" width="240" height="56" rx="10" fill="#183d32"/>
+    <text x="440" y="844" text-anchor="middle" dominant-baseline="central" fill="#fdfdf7" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="600">记入饭卡</text>
+    <text x="440" y="863" text-anchor="middle" dominant-baseline="central" fill="#d5e5d1" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12">积分 / 称号 / 海报</text>
+  </g>
+
+  <!-- ── 贯穿全程的旁路 ── -->
+  <rect x="40" y="902" width="800" height="48" rx="10" fill="#fdfdf7" stroke="#cdd8c9" stroke-dasharray="4 4"/>
+  <text x="60" y="926" dominant-baseline="central" fill="#183d32" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600">全程可收藏</text>
+  <text x="150" y="926" dominant-baseline="central" fill="#4d6257" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="12">食堂 / 菜品 / 餐馆 / 帖子 · 存在浏览器本地，不需要登录，跨标签页同步</text>
+</svg>

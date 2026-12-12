@@ -1,0 +1,23 @@
+# 运行时数据：账号、帖子、评价、榜单记录、用餐记录、上传的图片
+.local-food/
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+*.log
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 环境变量
+.env
+.env.local
+
+# SQLite 临时文件
+*.sqlite-shm
+*.sqlite-wal
