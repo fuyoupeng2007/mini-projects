@@ -1,0 +1,17 @@
+{
+  "name": "eleduck-work-samples",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node --test tests/domain.test.mjs && node tests/browser.mjs && node verify.mjs && node verify-v2.mjs && node final-check.mjs",
+    "test:domain": "node --test tests/domain.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "package:wordpress": "node package-wordpress.mjs",
+    "test:portfolio": "node tests/portfolio.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
