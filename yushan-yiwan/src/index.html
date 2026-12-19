@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6ec">
+  <meta name="description" content="打开喻山一碗，看看华科主校区食堂在哪里、今天吃什么，同校友分享一餐。">
+  <title>喻山一碗 · 华科食堂地图</title>
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" href="/campus-map.css">
+  <link rel="stylesheet" href="/campus.css">
+  <script type="module" src="/campus.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到内容</a>
+  <header class="site-header" id="site-header"></header>
+  <main class="site-shell" id="main">
+    <section id="overview" aria-labelledby="map-title">
+      <header class="overview-heading">
+        <div>
+          <p class="campus-kicker"><span class="campus-dot" aria-hidden="true"></span>华中科技大学 · 珞喻路主校区</p>
+          <h1 id="map-title">今天去哪个食堂？</h1>
+        </div>
+        <div class="overview-actions">
+          <a class="action-button overview-meal" href="/discover.html?meal=1#discover">今天吃什么</a>
+        </div>
+      </header>
+      <section class="near-me" id="near-me" aria-labelledby="near-me-title" hidden>
+        <div class="near-me-head">
+          <h2 id="near-me-title">从这里找餐</h2>
+          <form class="near-me-controls">
+            <label>出发地<select name="origin"><option value="">选择校园地标</option></select></label>
+            <label>预算<select name="budget"></select></label>
+          </form>
+        </div>
+        <div id="near-me-results" aria-live="polite"></div>
+      </section>
+      <div class="explore-frame">
+        <aside class="explore-list" aria-label="食堂列表">
+          <div class="list-head">
+            <div class="list-title-row"><h2>校园食堂</h2><span id="hall-count" class="count-pill" aria-live="polite"></span></div>
+            <label class="search-line">
+              <span class="search-icon" aria-hidden="true"></span>
+              <span class="screen-reader">搜索食堂或附近地标</span>
+              <input id="hall-search" type="search" placeholder="搜索食堂或附近地标" autocomplete="off">
+            </label>
+            <div id="zone-controls" class="zone-controls" aria-label="按片区筛选食堂">
+              <button type="button" data-zone="" aria-pressed="true">全部</button>
+              <button type="button" data-zone="东" aria-pressed="false">东区</button>
+              <button type="button" data-zone="中" aria-pressed="false">中区</button>
+              <button type="button" data-zone="西" aria-pressed="false">西区</button>
+            </div>
+          </div>
+          <div id="hall-list" class="hall-list" aria-live="polite"><p class="quiet-state">正在载入食堂清单…</p></div>
+        </aside>
+        <div class="map-column">
+          <div id="campus-map" class="map-mount" aria-label="主校区校园食堂地图">
+            <p id="map-loading" class="map-loading" role="status">正在载入校园地图…</p>
+          </div>
+          <div class="map-caption"><span><span class="map-key" aria-hidden="true"></span> 点击食堂标记查看菜单</span></div>
+        </div>
+      </div>
+      <nav class="quick-links" aria-label="快捷入口">
+        <a href="/discover.html#discover">校内餐饮</a>
+        <a href="/discover.html#nearby">周边餐馆</a>
+        <a href="/discover.html#ranking">美食榜单</a>
+        <a href="/journal.html">我的饭卡</a>
+      </nav>
+      <details class="pending-list" id="pending-list" hidden>
+        <summary id="pending-summary"></summary>
+        <ul id="pending-content"></ul>
+      </details>
+      <details class="pending-list" id="leads-list" hidden>
+        <summary id="leads-summary"></summary>
+        <ul class="lead-list" id="leads-content"></ul>
+      </details>
+    </section>
+    <section id="detail" hidden aria-live="off"></section>
+  </main>
+  <footer class="site-shell site-footer">
+    <span>喻山一碗 · 华科主校区</span>
+    <a href="https://hq.hust.edu.cn/ysfw/stfw.htm" target="_blank" rel="noopener noreferrer">食堂信息来源 ↗</a>
+  </footer>
+
+  <dialog id="campus-dialog" class="campus-dialog" aria-labelledby="dialog-title">
+    <div id="dialog-content"></div>
+  </dialog>
+  <div id="campus-notice" class="notice" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

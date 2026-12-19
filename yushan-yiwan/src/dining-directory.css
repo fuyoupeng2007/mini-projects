@@ -1,0 +1,199 @@
+.dining-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px 24px;
+  padding-block: 0 18px;
+  border-bottom: 1px solid var(--line);
+}
+.dining-modes { display: flex; gap: 6px; padding: 4px; background: var(--sage); border-radius: var(--radius-md) }
+.dining-modes button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 7px 14px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--ink);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.dining-modes button[aria-pressed="true"] { background: var(--ink); color: var(--white) }
+.search-line.dining-search { flex: 1 1 290px; max-width: 480px; min-height: 46px; min-width: 0 }
+.dining-search input { min-width: 0; width: 100%; background: transparent }
+.dining-jump { display: flex; align-items: center; gap: 12px; color: var(--muted); font-size: var(--text-sm); padding-block: 10px 0 }
+.dining-jump a { color: var(--ink); text-underline-offset: 4px; padding-block: 6px }
+.directory-canteen, .directory-results { padding-block: 24px }
+.directory-section-head { display: flex; justify-content: space-between; align-items: center; gap: 10px 20px; flex-wrap: wrap; margin-bottom: 16px }
+.directory-section-head h2, .directory-saved h2, .dining-community h2 { margin: 0; font-size: var(--text-xl); font-family: var(--display); font-weight: 800 }
+.directory-section-head p { margin: 5px 0 0; color: var(--muted); font-size: var(--text-sm) }
+.directory-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 17px }
+.directory-zones > div { border: 1px solid var(--line-soft); background: var(--white); border-radius: var(--radius-lg); overflow: hidden; min-width: 0; box-shadow: var(--shadow-card) }
+.directory-zones h3 { display: flex; align-items: center; gap: 8px; font-size: var(--text-lg); margin: 0; padding: 12px 14px; background: var(--paper); border-bottom: 1px solid var(--line-soft) }
+.directory-zones h3::before { content: ""; width: 3px; height: 15px; border-radius: 2px; background: var(--accent-rank); flex: none }
+.directory-zones ul, .directory-places, .directory-saved-halls { margin: 0; padding: 0; list-style: none }
+.directory-zones ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 2px 10px 5px; column-gap: 10px }
+.directory-hall { min-width: 0; display: flex; align-items: center; gap: 2px; border-bottom: 1px solid var(--line-soft) }
+.directory-hall a { min-width: 0; flex: 1; padding: 10px 1px; text-decoration: none }
+.directory-hall strong { display: block; font-size: var(--text-base); line-height: 1.5 }
+.directory-hall span { display: block; color: var(--muted); font-size: var(--text-xs); line-height: 1.4 }
+.directory-hall a:hover strong, .directory-dish a:hover, .place-links a:hover, .directory-area-head a:hover { text-decoration: underline; text-decoration-color: var(--persimmon); text-underline-offset: 3px }
+.dining-bookmark { display: grid; place-items: center; padding: 0; border: 1px solid transparent; border-radius: var(--radius-sm); min-width: 31px; min-height: 34px; color: var(--ink); background: transparent; flex: none }
+.dining-bookmark:hover { background: var(--sage); border-color: var(--line-soft) }
+.dining-bookmark[aria-pressed="true"] svg { fill: var(--persimmon); stroke: var(--persimmon) }
+.directory-areas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 18px; padding-block: 12px 24px }
+.directory-area { display: grid; min-width: 0; background: var(--white); border: 1px solid var(--line-soft); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-card) }
+.directory-area-with-photo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) }
+.directory-area-head { padding: 15px 16px; align-self: center; min-width: 0 }
+.directory-area-head h3 { margin: 0; font-family: var(--display); font-size: var(--text-2xl); font-weight: 850 }
+.directory-area-head h3, .directory-results h2 { scroll-margin-top: 104px }
+.directory-area-head p { margin: 6px 0 13px; color: var(--muted); font-size: var(--text-sm); line-height: 1.6 }
+.directory-area-head a, .place-links a, .directory-area-photo a { text-underline-offset: 3px; text-decoration-color: #83978a }
+.directory-area-head > a { font-size: var(--text-sm) }
+.directory-area-photo { margin: 0; min-width: 0; background: var(--sage) }
+.directory-area-photo img { width: 100%; height: 125px; object-fit: cover; object-position: center 44% }
+.directory-area-photo a:focus-visible, .directory-dish-photo:focus-visible { outline-offset: -3px }
+.directory-area-photo figcaption { padding: 6px 8px; color: var(--muted); font-size: var(--text-xs); line-height: 1.5 }
+.directory-places { grid-column: 1 / -1; padding-inline: 14px }
+.directory-place { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; padding: 12px 0; border-top: 1px solid var(--line-soft) }
+.directory-place h3 { margin: 0; font-size: var(--text-base); line-height: 1.4 }
+.directory-place p { margin: 4px 0 0; color: var(--muted); font-size: var(--text-xs); line-height: 1.5 }
+.place-links { display: flex; gap: 12px; margin-top: 7px; font-size: var(--text-xs); align-items: center; flex-wrap: wrap }
+.directory-nearby { grid-template-columns: 1fr; padding-top: 24px }
+.directory-nearby .directory-area { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) }
+.directory-nearby .directory-area-photo img { height: clamp(150px, 21vw, 236px) }
+.directory-nearby .directory-area-head { padding: 26px 30px }
+.directory-nearby .directory-area-head h3 { font-size: clamp(26px, 2.4vw, 32px) }
+.directory-nearby .directory-area-head p { margin: 8px 0 15px }
+.directory-nearby .directory-places, .directory-saved .directory-places { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px }
+.directory-menu-filters, .directory-pages { display: flex; flex-wrap: wrap; align-items: center; gap: 9px }
+.directory-menu-filters select { border: 1px solid var(--line-mid); min-height: 40px; background: var(--white); color: var(--ink); border-radius: var(--radius-md); padding: 6px 9px; max-width: 100% }
+.directory-dish-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 18px }
+.directory-dish { display: flex; align-items: center; min-width: 0; background: var(--white); border: 1px solid var(--line-soft); border-radius: var(--radius-md); padding: 9px 8px 9px 12px; gap: 10px }
+.directory-dish:hover { border-color: var(--line-strong) }
+.directory-dish-photo { display: block; flex: none; border-radius: 6px; overflow: hidden }
+.directory-dish-photo img { display: block; width: 52px; height: 52px; object-fit: cover }
+.directory-dish-body { flex: 1; min-width: 0 }
+.directory-dish h3 { margin: 0; font-size: var(--text-base); line-height: 1.4; overflow-wrap: anywhere }
+.directory-dish h3 a { text-decoration: none }
+.directory-dish p { margin: 3px 0; color: var(--muted); font-size: var(--text-sm); line-height: 1.4 }
+.directory-dish .dining-bookmark { flex: none }
+.directory-price { color: var(--accent-price); font-weight: 750; font-size: var(--text-sm) }
+.directory-price.is-unknown, .directory-price-note, .directory-budget-note { color: var(--muted); font-size: var(--text-sm) }
+.directory-price-note { margin-inline-start: 7px }
+.directory-budget-note { margin: 0 0 12px }
+.directory-ranking { padding-block: 15px 24px }
+.directory-rank-tabs { margin-bottom: 16px }
+.directory-rank-list { margin: 0; padding: 0; list-style: none; grid-template-columns: 1fr }
+.directory-rank-list > li { min-width: 0 }
+.directory-rank-list.is-ranked > li { display: grid; grid-template-columns: 34px minmax(0, 1fr); align-items: center; gap: 8px }
+.directory-rank-number { text-align: center; color: var(--ink); font-weight: 800; font-variant-numeric: tabular-nums }
+.directory-rank-list.is-ranked > li:first-child .directory-rank-number { color: var(--accent-rank) }
+
+/* 前三名奖牌：牌面在 dining-medals.js 里画，数字是 span 内的真实文本 <b>。
+   列宽 34px 不变（第四名起仍是纯数字），所以奖牌不会挤压右侧卡片。
+   牌面圆心在 viewBox 的 (24, 24)，铺满 34×45 后落在 16.875px = 盒高的 37.5%，
+   所以 <b> 用 height: 75% 的绝对定位盒子居中 —— 数字始终落在圆心，不随字体度量漂移。 */
+.directory-rank-number.is-medal {
+  position: relative;
+  width: 34px;
+  height: 45px;
+  justify-self: center;
+  color: var(--persimmon);
+  font: 850 18px/1 var(--display);
+}
+.directory-rank-number.is-medal > b {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 75%;
+  display: grid;
+  place-items: center;
+  font-weight: inherit;
+}
+.directory-rank-number.is-medal-2 { color: #536a5c }
+.directory-rank-number.is-medal-3 { color: #7a4526 }
+.directory-rank-medal {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 1px 2px #14261e26);
+}
+.directory-dish .directory-rank-reason { color: var(--ink) }
+.directory-pages { justify-content: center; margin-top: 18px; font-size: var(--text-sm) }
+.directory-hall-results { padding-bottom: 0 }
+.directory-hall-results h2 { margin: 0 0 8px; font: 800 var(--text-xl) var(--display) }
+.directory-pages button:disabled { opacity: .45; cursor: default }
+.directory-empty { padding: 18px; border: 1px dashed var(--line-mid); border-radius: var(--radius-md); color: var(--muted) }
+
+/* 榜单空态：插画 + 一句「为什么空」+ 一个能做的下一步。
+   之前只有一条虚线框加一句话，看起来像页面没加载完。 */
+.directory-empty-state {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding: 34px 24px 30px;
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-lg);
+  background: var(--white);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+}
+.directory-empty-state .directory-empty-art { display: block; width: clamp(120px, 16vw, 168px); height: auto; margin-bottom: 2px }
+.directory-empty-state h3 { margin: 0; font-family: var(--display); font-size: var(--text-xl); font-weight: 800; color: var(--deep); line-height: 1.35 }
+.directory-empty-state p { margin: 0; max-width: 46ch; color: var(--muted); font-size: var(--text-sm); line-height: 1.65 }
+.directory-empty-state .button { margin-top: 6px }
+@media (max-width: 640px) {
+  .directory-empty-state { padding: 26px 16px 24px }
+  .directory-empty-state h3 { font-size: var(--text-lg) }
+}
+.directory-saved, .dining-community { margin-block: 12px 26px }
+.directory-saved h2, .dining-community h2 { margin-bottom: 13px }
+.directory-saved-halls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 12px }
+
+/* 收藏页按类型分组：食堂 / 菜品 / 餐馆。原来三类混在「餐馆与菜单」一个列表里，
+   标题和内容不符，容易以为只能收藏餐厅。 */
+.directory-saved-total { margin: 0 0 18px; color: var(--muted); font-size: var(--text-sm) }
+.directory-saved-group { margin-bottom: 24px }
+.directory-saved-group > header { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line-soft) }
+.directory-saved-group h3 { margin: 0; font-family: var(--display); font-size: var(--text-lg); font-weight: 800; color: var(--deep) }
+.directory-saved-group > header p { margin: 0; color: var(--muted); font-size: var(--text-xs) }
+.directory-saved-group .directory-saved-halls { margin-bottom: 0 }
+.directory-saved-group .directory-places { margin-bottom: 0 }
+@media (max-width: 940px) {
+  .directory-zones { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+  .directory-zones ul { grid-template-columns: 1fr }
+}
+@media (max-width: 640px) {
+  .dining-controls { gap: 9px; padding-bottom: 12px }
+  .dining-modes { width: 100% }
+  .dining-modes button { flex: 1; font-size: var(--text-base) }
+  .dining-modes button { gap: 4px; padding-inline: 7px }
+  .dining-modes button svg { flex: none }
+  .search-line.dining-search { max-width: none; flex-basis: 100% }
+  .directory-zones, .directory-areas, .directory-nearby .directory-places, .directory-saved .directory-places { grid-template-columns: 1fr }
+  .directory-zones { gap: 9px }
+  .directory-dish-grid { grid-template-columns: 1fr }
+  .directory-zones ul, .directory-saved-halls { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .directory-area-photo img { height: 110px }
+  .directory-area-head { padding: 11px }
+  .directory-area-head h3 { font-size: var(--text-xl) }
+  .directory-nearby .directory-area { grid-template-columns: 1fr }
+  .directory-nearby .directory-area-photo img { height: 175px }
+  .directory-nearby .directory-area-head { padding: 13px }
+  .directory-area-head h3, .directory-results h2 { scroll-margin-top: 95px }
+}
+
+.directory-dish-photo { position: relative }
+.directory-dish-photo img { width: 108px; height: 83px }
+.directory-dish { padding: 8px 8px 8px 9px }
+.directory-dish .directory-rank-reason { color: var(--ink); font-variant-numeric: tabular-nums }
+@media (max-width: 420px) { .directory-dish-photo img { width: 83px; height: 74px } }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .directory-dish-photo img { transition: transform .2s ease-out }
+  .directory-dish:hover .directory-dish-photo img { transform: scale(1.045) }
+}
