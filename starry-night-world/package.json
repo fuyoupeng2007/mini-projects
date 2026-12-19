@@ -1,0 +1,14 @@
+{
+  "name": "starry-night-world",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node serve.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1"
+  }
+}
